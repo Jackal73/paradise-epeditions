@@ -118,7 +118,7 @@ function handleBookingSubmit(event) {
 
   setTimeout(() => {
     alert(
-      "Thank you for your booking request! We will contact you within 24 hours to confirm your adventure."
+      "Thank you for your booking request! We will contact you within 24 hours to confirm your adventure.",
     );
     closeBookingPopup();
     event.target.reset();
@@ -146,7 +146,7 @@ const cardObserver = new IntersectionObserver((entries) => {
 // Observe all cards for animation
 document.addEventListener("DOMContentLoaded", function () {
   const cards = document.querySelectorAll(
-    ".feature-card, .package-card, .testimonial-card, .blog-card"
+    ".feature-card, .package-card, .testimonial-card, .blog-card",
   );
   cards.forEach((card, index) => {
     card.style.opacity = "0";
